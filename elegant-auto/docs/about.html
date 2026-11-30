@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Auto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Elegant Auto</h1>
+        <h2>Отношението е на първо място.</h2>
+        <hr>
+    </header>
+
+    <section class="top">
+        <!-- burger: shown on phones only -->
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+            <span class="burger__lines"><i></i><i></i></span>
+            Меню
+        </button>
+
+        <nav class="menu" id="menu">
+            <button onclick="window.location.href='../index.html'">Начало</button>
+            <button onclick="window.location.href='cars.html'">Автомобили</button>
+            <button onclick="window.location.href='parts.html'">Части</button>
+            <button onclick="window.location.href='about.html'">За нас</button>
+            <button onclick="window.location.href='contacts.html'">Контакти</button>
+        </nav>
+    </section>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

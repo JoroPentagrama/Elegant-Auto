@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автомобили - Elegant Auto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <button class="brands-btn" type="button" aria-expanded="false" aria-controls="brandMenu">
+            <span class="brands-btn__lines"><i></i><i></i></span>
+            Марки
+        </button>
+        <h1>Elegant Auto</h1>
+        <h2>Отношението е на първо място.</h2>
+        <hr>
+    </header>
+
+    <section class="top">
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+            <span class="burger__lines"><i></i><i></i></span>
+            Меню
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="../index.html">Начало</a>
+            <a href="cars.html" class="active">Автомобили</a>
+            <a href="parts.html">Части</a>
+            <a href="about.html">За нас</a>
+            <a href="contacts.html">Контакти</a>
+        </nav>
+    </section>
+
+    <div class="drawer-overlay" id="brandOverlay"></div>
+    <aside class="drawer" id="brandMenu" aria-label="Марки автомобили" aria-hidden="true">
+        <div class="drawer__head">
+            <div>
+                <span class="drawer__eyebrow">Марки</span>
+                <p class="drawer__text">Избери марка и виж автомобили и части само за нея.</p>
+            </div>
+            <button class="drawer__close" type="button" aria-label="Затвори менюто">
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"></path></svg>
+            </button>
+        </div>
+        <ul class="drawer__list">
+            <li style="--i:0"><a href="brands/bmw.html"><span>BMW</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:1"><a href="brands/audi.html"><span>Audi</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:2"><a href="brands/volkswagen.html"><span>Volkswagen</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:3"><a href="brands/mercedes.html"><span>Mercedes-Benz</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:4"><a href="brands/opel.html"><span>Opel</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:5"><a href="brands/toyota.html"><span>Toyota</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:6"><a href="brands/ford.html"><span>Ford</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:7"><a href="brands/skoda.html"><span>Škoda</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:8"><a href="brands/renault.html"><span>Renault</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:9"><a href="brands/peugeot.html"><span>Peugeot</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+        <div class="drawer__foot"><a href="cars.html">Всички автомобили</a></div>
+    </aside>
+
+    <main class="mid">
+
+        <!-- ===== ЗАГЛАВИЕ НА СТРАНИЦАТА ===== -->
+        <section class="sec sec--page">
+            <div class="sec__head reveal">
+                <nav class="crumbs" aria-label="Навигация">
+                    <a href="../index.html">Начало</a><span aria-hidden="true">/</span><span aria-current="page">Автомобили</span>
+                </nav>
+                <span class="eyebrow">Наличности</span>
+                <h2 class="sec__title">Автомобили</h2>
+                <p class="sec__sub">Разгледай цялата наличност. Всеки автомобил е проверен и готов за път.</p>
+            </div>
+        </section>
+
+        <!-- ===== ФИЛТРИ + РЕЗУЛТАТИ ===== -->
+        <section class="catalog">
+
+            <!-- само на телефон: показва / скрива филтрите -->
+            <button class="filters-toggle" type="button" aria-expanded="false" aria-controls="filters">Филтри</button>
+
+            <aside class="filters" id="filters" aria-label="Филтри">
+                <form class="filters__form" onsubmit="return false">
+                    <span class="filters__title">Филтри</span>
+
+                    <div class="field">
+                        <label class="field__label" for="f-brand">Марка</label>
+                        <select class="control" id="f-brand" name="brand">
+                            <option value="">Всички марки</option>
+                            <option>BMW</option><option>Audi</option><option>Volkswagen</option><option>Mercedes-Benz</option>
+                            <option>Opel</option><option>Toyota</option><option>Ford</option><option>Škoda</option>
+                            <option>Renault</option><option>Peugeot</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label class="field__label" for="f-model">Модел</label>
+                        <select class="control" id="f-model" name="model">
+                            <option value="">Всички модели</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <span class="field__label">Цена (€)</span>
+                        <div class="field__row">
+                            <input class="control" type="number" inputmode="numeric" name="price_from" placeholder="От" aria-label="Цена (€) от">
+                            <input class="control" type="number" inputmode="numeric" name="price_to" placeholder="До" aria-label="Цена (€) до">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Година</span>
+                        <div class="field__row">
+                            <input class="control" type="number" inputmode="numeric" name="year_from" placeholder="От" aria-label="Година от">
+                            <input class="control" type="number" inputmode="numeric" name="year_to" placeholder="До" aria-label="Година до">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="field__label" for="f-km">Пробег до (км)</label>
+                        <input class="control" id="f-km" type="number" inputmode="numeric" name="km_to" placeholder="напр. 150 000">
+                    </div>
+
+                    <fieldset class="field">
+                        <legend class="field__label">Гориво</legend>
+                        <div class="pills">
+                        <label class="pill"><input type="checkbox" name="fuel"><span>Дизел</span></label>
+                        <label class="pill"><input type="checkbox" name="fuel"><span>Бензин</span></label>
+                        <label class="pill"><input type="checkbox" name="fuel"><span>Хибрид</span></label>
+                        <label class="pill"><input type="checkbox" name="fuel"><span>Електро</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="field">
+                        <legend class="field__label">Скоростна кутия</legend>
+                        <div class="pills">
+                        <label class="pill"><input type="checkbox" name="gearbox"><span>Ръчна</span></label>
+                        <label class="pill"><input type="checkbox" name="gearbox"><span>Автоматична</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="field">
+                        <legend class="field__label">Каросерия</legend>
+                        <div class="pills">
+                        <label class="pill"><input type="checkbox" name="body"><span>Седан</span></label>
+                        <label class="pill"><input type="checkbox" name="body"><span>Комби</span></label>
+                        <label class="pill"><input type="checkbox" name="body"><span>SUV</span></label>
+                        <label class="pill"><input type="checkbox" name="body"><span>Хечбек</span></label>
+                        <label class="pill"><input type="checkbox" name="body"><span>Купе</span></label>
+                        </div>
+                    </fieldset>
+
+                    <div class="filters__actions">
+                        <button class="btn" type="submit">Покажи резултати</button>
+                        <button class="filters__clear" type="reset">Изчисти филтрите</button>
+                    </div>
+                </form>
+            </aside>
+
+            <div class="results">
+                <div class="results__bar">
+                    <p class="results__count"><b>00</b> автомобила</p>
+                    <label class="results__sort">Подреди
+                        <select class="control" name="sort">
+                            <option>Най-нови</option>
+                            <option>Цена: ниска към висока</option>
+                            <option>Цена: висока към ниска</option>
+                            <option>Година: нова към стара</option>
+                            <option>Пробег: нисък към висок</option>
+                        </select>
+                    </label>
+                </div>
+
+                <!-- За истинска снимка сложи <img src="../images/cars/име.jpg" alt="Марка Модел">
+                     като първи елемент в .car__media. Докато няма снимка, се вижда заместител. -->
+                <div class="cars cars--list">
+                    <article class="car">
+                        <div class="car__media" style="--tone:#2a2f38">
+                        <span class="car__badge">Нов внос</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Марка Модел</h3>
+                            <p class="car__meta">Година · Гориво · Кутия</p>
+                            <ul class="car__specs"><li>000 000 км</li><li>000 к.с.</li></ul>
+                            <div class="car__foot">
+                                <span class="car__price">00 000 €</span>
+                                <a href="car.html" class="car__link">Виж <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car">
+                        <div class="car__media" style="--tone:#372f22">
+                        <span class="car__badge">Топ оферта</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Марка Модел</h3>
+                            <p class="car__meta">Година · Гориво · Кутия</p>
+                            <ul class="car__specs"><li>000 000 км</li><li>000 к.с.</li></ul>
+                            <div class="car__foot">
+                                <span class="car__price">00 000 €</span>
+                                <a href="car.html" class="car__link">Виж <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car">
+                        <div class="car__media" style="--tone:#1f2e2d">
+                        <span class="car__badge">Нисък пробег</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Марка Модел</h3>
+                            <p class="car__meta">Година · Гориво · Кутия</p>
+                            <ul class="car__specs"><li>000 000 км</li><li>000 к.с.</li></ul>
+                            <div class="car__foot">
+                                <span class="car__price">00 000 €</span>
+                                <a href="car.html" class="car__link">Виж <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car">
+                        <div class="car__media" style="--tone:#2d2630">
+                        <span class="car__badge">Сервизна история</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Марка Модел</h3>
+                            <p class="car__meta">Година · Гориво · Кутия</p>
+                            <ul class="car__specs"><li>000 000 км</li><li>000 к.с.</li></ul>
+                            <div class="car__foot">
+                                <span class="car__price">00 000 €</span>
+                                <a href="car.html" class="car__link">Виж <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car">
+                        <div class="car__media" style="--tone:#2b2b2b">
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Марка Модел</h3>
+                            <p class="car__meta">Година · Гориво · Кутия</p>
+                            <ul class="car__specs"><li>000 000 км</li><li>000 к.с.</li></ul>
+                            <div class="car__foot">
+                                <span class="car__price">00 000 €</span>
+                                <a href="car.html" class="car__link">Виж <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car">
+                        <div class="car__media" style="--tone:#25303f">
+                        <span class="car__badge">Гаранция</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Марка Модел</h3>
+                            <p class="car__meta">Година · Гориво · Кутия</p>
+                            <ul class="car__specs"><li>000 000 км</li><li>000 к.с.</li></ul>
+                            <div class="car__foot">
+                                <span class="car__price">00 000 €</span>
+                                <a href="car.html" class="car__link">Виж <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <nav class="pager" aria-label="Страници">
+                    <a href="#" aria-label="Предишна страница">←</a>
+                    <a href="#" aria-current="page">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#" aria-label="Следваща страница">→</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- ===== ПОКАНА ЗА КОНТАКТ ===== -->
+        <section class="sec">
+            <div class="cta reveal">
+                <span class="eyebrow">Търсиш конкретен автомобил?</span>
+                <h3 class="sec__title">Ще го намерим за теб</h3>
+                <p class="sec__sub">Кажи ни марка, модел и бюджет, а ние ще потърсим подходящия автомобил.</p>
+                <div class="cta__actions">
+                    <a href="contacts.html" class="btn">Изпрати запитване</a>
+                    <a href="parts.html" class="btn btn--ghost">Виж частите</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ФУТЪР ===== -->
+        <footer class="site-footer">
+            <div class="site-footer__grid">
+                <div>
+                    <span class="site-footer__brand">Elegant Auto</span>
+                    <p class="site-footer__text">Отношението е на първо място.</p>
+                </div>
+                <div>
+                    <h5>Контакти</h5>
+                    <ul>
+                        <li>[Адрес на салона]</li>
+                        <li>[Телефон]</li>
+                        <li>[Имейл]</li>
+                        <li>[Работно време]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="site-footer__bar">
+                <span>&copy; 2026 Elegant Auto. All rights reserved.</span>
+                <span>Made by Joroman</span>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/menu.js"></script>
+</body>
+</html>

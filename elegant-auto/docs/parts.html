@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Части - Elegant Auto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header">
+        <button class="brands-btn" type="button" aria-expanded="false" aria-controls="brandMenu">
+            <span class="brands-btn__lines"><i></i><i></i></span>
+            Марки
+        </button>
+        <h1>Elegant Auto</h1>
+        <h2>Отношението е на първо място.</h2>
+        <hr>
+    </header>
+
+    <section class="top">
+        <!-- burger: shown on phones only -->
+        <button class="burger" aria-expanded="false" aria-controls="menu">
+            <span class="burger__lines"><i></i><i></i></span>
+            Меню
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="../index.html">Начало</a>
+            <a href="cars.html">Автомобили</a>
+            <a href="parts.html" class="active">Части</a>
+            <a href="about.html">За нас</a>
+            <a href="contacts.html">Контакти</a>
+        </nav>
+    </section>
+
+    <div class="drawer-overlay" id="brandOverlay"></div>
+    <aside class="drawer" id="brandMenu" aria-label="Марки автомобили" aria-hidden="true">
+        <div class="drawer__head">
+            <div>
+                <span class="drawer__eyebrow">Марки</span>
+                <p class="drawer__text">Избери марка и виж автомобили и части само за нея.</p>
+            </div>
+            <button class="drawer__close" type="button" aria-label="Затвори менюто">
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"></path></svg>
+            </button>
+        </div>
+        <ul class="drawer__list">
+            <li style="--i:0"><a href="brands/bmw.html"><span>BMW</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:1"><a href="brands/audi.html"><span>Audi</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:2"><a href="brands/volkswagen.html"><span>Volkswagen</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:3"><a href="brands/mercedes.html"><span>Mercedes-Benz</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:4"><a href="brands/opel.html"><span>Opel</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:5"><a href="brands/toyota.html"><span>Toyota</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:6"><a href="brands/ford.html"><span>Ford</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:7"><a href="brands/skoda.html"><span>Škoda</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:8"><a href="brands/renault.html"><span>Renault</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+            <li style="--i:9"><a href="brands/peugeot.html"><span>Peugeot</span><span class="drawer__arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+        <div class="drawer__foot"><a href="cars.html">Всички автомобили</a></div>
+    </aside>
+
+    <main class="mid">
+
+        <!-- ===== ЗАГЛАВИЕ НА СТРАНИЦАТА ===== -->
+        <section class="sec sec--page">
+            <div class="sec__head reveal">
+                <nav class="crumbs" aria-label="Навигация">
+                    <a href="../index.html">Начало</a><span aria-hidden="true">/</span><span aria-current="page">Части</span>
+                </nav>
+                <span class="eyebrow">Поддръжка</span>
+                <h2 class="sec__title">Части</h2>
+                <p class="sec__sub">Намери правилната част за своя автомобил - бързо и без грешка.</p>
+            </div>
+        </section>
+
+        <!-- ===== ТЪРСЕНЕ ПО АВТОМОБИЛ ===== -->
+        <div class="finder reveal">
+            <div>
+                <span class="eyebrow">Бързо търсене</span>
+                <h3 class="finder__title">Намери части за своя автомобил</h3>
+            </div>
+            <form class="finder__form" onsubmit="return false">
+                <select class="control" name="brand" aria-label="Марка"><option value="">Марка</option><option>BMW</option><option>Audi</option><option>Volkswagen</option><option>Mercedes-Benz</option><option>Opel</option><option>Toyota</option><option>Ford</option><option>Škoda</option><option>Renault</option><option>Peugeot</option></select>
+                <select class="control" name="model" aria-label="Модел"><option value="">Модел</option></select>
+                <select class="control" name="year" aria-label="Година"><option value="">Година</option></select>
+                <button class="btn" type="submit">Намери части</button>
+            </form>
+        </div>
+
+        <!-- ===== КАТЕГОРИИ ===== -->
+        <section class="sec">
+            <div class="sec__head reveal">
+                <span class="eyebrow">Каталог</span>
+                <h3 class="sec__title">Части по категория</h3>
+                <p class="sec__sub">Избери категория, за да видиш всичко подходящо в нея.</p>
+            </div>
+            <div class="cats reveal">
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/></svg>
+                    <span class="cats__name">Гуми и джанти</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12l3 3v5H4z"/><path d="M7 9V6h5v3M2 13h2M2 16h2"/></svg>
+                    <span class="cats__name">Двигател</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 018 8M8 12a4 4 0 004 4"/></svg>
+                    <span class="cats__name">Спирачки</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7 6 10a6 6 0 01-12 0c0-3 3-6 6-10z"/></svg>
+                    <span class="cats__name">Филтри и масла</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M12 3v3l-4 2 8 2-8 2 8 2-4 2v3M9 21h6"/></svg>
+                    <span class="cats__name">Окачване</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>
+                    <span class="cats__name">Електрика и осветление</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15l2-6h14l2 6M3 15v4h18v-4M7 19v1M17 19v1"/></svg>
+                    <span class="cats__name">Купе и каросерия</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+                <a href="#parts">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
+                    <span class="cats__name">Аксесоари</span>
+                    <span class="cats__count">00 артикула</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== ЗАГЛАВИЕ НА СПИСЪКА ===== -->
+        <section class="sec" id="parts">
+            <div class="sec__head reveal">
+                <span class="eyebrow">Наличности</span>
+                <h3 class="sec__title">Популярни части</h3>
+                <p class="sec__sub">Не откри каквото търсиш? Използвай филтрите или ни пиши.</p>
+            </div>
+        </section>
+
+        <!-- ===== ФИЛТРИ + РЕЗУЛТАТИ ===== -->
+        <section class="catalog">
+
+            <!-- само на телефон: показва / скрива филтрите -->
+            <button class="filters-toggle" type="button" aria-expanded="false" aria-controls="filters">Филтри</button>
+
+            <aside class="filters" id="filters" aria-label="Филтри">
+                <form class="filters__form" onsubmit="return false">
+                    <span class="filters__title">Филтри</span>
+
+                    <div class="field">
+                        <label class="field__label" for="p-cat">Категория</label>
+                        <select class="control" id="p-cat" name="category">
+                            <option value="">Всички категории</option>
+                            <option>Гуми и джанти</option><option>Двигател</option><option>Спирачки</option><option>Филтри и масла</option><option>Окачване</option><option>Електрика и осветление</option><option>Купе и каросерия</option><option>Аксесоари</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label class="field__label" for="p-brand">Марка автомобил</label>
+                        <select class="control" id="p-brand" name="brand">
+                            <option value="">Всички марки</option>
+                            <option>BMW</option><option>Audi</option><option>Volkswagen</option><option>Mercedes-Benz</option><option>Opel</option><option>Toyota</option><option>Ford</option><option>Škoda</option><option>Renault</option><option>Peugeot</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label class="field__label" for="p-model">Модел</label>
+                        <select class="control" id="p-model" name="model">
+                            <option value="">Всички модели</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <span class="field__label">Цена (€)</span>
+                        <div class="field__row">
+                            <input class="control" type="number" inputmode="numeric" name="price_from" placeholder="От" aria-label="Цена от">
+                            <input class="control" type="number" inputmode="numeric" name="price_to" placeholder="До" aria-label="Цена до">
+                        </div>
+                    </div>
+
+                    <fieldset class="field">
+                        <legend class="field__label">Състояние</legend>
+                        <div class="pills">
+                            <label class="pill"><input type="checkbox" name="condition"><span>Нова</span></label>
+                            <label class="pill"><input type="checkbox" name="condition"><span>Употребявана</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="field">
+                        <legend class="field__label">Произход</legend>
+                        <div class="pills">
+                            <label class="pill"><input type="checkbox" name="origin"><span>Оригинал</span></label>
+                            <label class="pill"><input type="checkbox" name="origin"><span>Аналог</span></label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="field">
+                        <legend class="field__label">Наличност</legend>
+                        <div class="pills">
+                            <label class="pill"><input type="checkbox" name="stock"><span>Само налични</span></label>
+                        </div>
+                    </fieldset>
+
+                    <div class="filters__actions">
+                        <button class="btn" type="submit">Покажи резултати</button>
+                        <button class="filters__clear" type="reset">Изчисти филтрите</button>
+                    </div>
+                </form>
+            </aside>
+
+            <div class="results">
+                <div class="results__bar">
+                    <p class="results__count"><b>00</b> части</p>
+                    <label class="results__sort">Подреди
+                        <select class="control" name="sort">
+                            <option>Най-нови</option>
+                            <option>Цена: ниска към висока</option>
+                            <option>Цена: висока към ниска</option>
+                            <option>Най-търсени</option>
+                        </select>
+                    </label>
+                </div>
+
+                <!-- За истинска снимка сложи <img src="../images/parts/име.jpg" alt="Име на част">
+                     като първи елемент в .car__media. Докато няма снимка, се вижда заместител. -->
+                <div class="cars cars--list">
+                    <article class="car car--part">
+                        <div class="car__media" style="--tone:#2a2f38">
+                        <span class="car__badge">Оригинал</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Име на част</h3>
+                            <p class="car__meta">Подходяща за: Марка Модел</p>
+                            <ul class="car__specs"><li>Арт. № 000000</li><li>Категория</li></ul>
+                            <p class="part__stock"><i aria-hidden="true"></i>В наличност</p>
+                            <div class="car__foot">
+                                <span class="car__price">000 €</span>
+                                <a href="contacts.html" class="car__link">Запитване <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car car--part">
+                        <div class="car__media" style="--tone:#372f22">
+                        <span class="car__badge">Промоция</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Име на част</h3>
+                            <p class="car__meta">Подходяща за: Марка Модел</p>
+                            <ul class="car__specs"><li>Арт. № 000000</li><li>Категория</li></ul>
+                            <p class="part__stock"><i aria-hidden="true"></i>В наличност</p>
+                            <div class="car__foot">
+                                <span class="car__price">000 €</span>
+                                <a href="contacts.html" class="car__link">Запитване <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car car--part">
+                        <div class="car__media" style="--tone:#1f2e2d">
+                        <span class="car__badge">Нова</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Име на част</h3>
+                            <p class="car__meta">Подходяща за: Марка Модел</p>
+                            <ul class="car__specs"><li>Арт. № 000000</li><li>Категория</li></ul>
+                            <p class="part__stock"><i aria-hidden="true"></i>В наличност</p>
+                            <div class="car__foot">
+                                <span class="car__price">000 €</span>
+                                <a href="contacts.html" class="car__link">Запитване <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car car--part">
+                        <div class="car__media" style="--tone:#2d2630">
+                        <span class="car__badge">Аналог</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Име на част</h3>
+                            <p class="car__meta">Подходяща за: Марка Модел</p>
+                            <ul class="car__specs"><li>Арт. № 000000</li><li>Категория</li></ul>
+                            <p class="part__stock"><i aria-hidden="true"></i>В наличност</p>
+                            <div class="car__foot">
+                                <span class="car__price">000 €</span>
+                                <a href="contacts.html" class="car__link">Запитване <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car car--part">
+                        <div class="car__media" style="--tone:#2b2b2b">
+                        <span class="car__badge">Употребявана</span>
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Име на част</h3>
+                            <p class="car__meta">Подходяща за: Марка Модел</p>
+                            <ul class="car__specs"><li>Арт. № 000000</li><li>Категория</li></ul>
+                            <p class="part__stock"><i aria-hidden="true"></i>В наличност</p>
+                            <div class="car__foot">
+                                <span class="car__price">000 €</span>
+                                <a href="contacts.html" class="car__link">Запитване <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car car--part">
+                        <div class="car__media" style="--tone:#25303f">
+                        </div>
+                        <div class="car__body">
+                            <h3 class="car__title">Име на част</h3>
+                            <p class="car__meta">Подходяща за: Марка Модел</p>
+                            <ul class="car__specs"><li>Арт. № 000000</li><li>Категория</li></ul>
+                            <p class="part__stock"><i aria-hidden="true"></i>В наличност</p>
+                            <div class="car__foot">
+                                <span class="car__price">000 €</span>
+                                <a href="contacts.html" class="car__link">Запитване <i>→</i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <nav class="pager" aria-label="Страници">
+                    <a href="#" aria-label="Предишна страница">←</a>
+                    <a href="#" aria-current="page">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#" aria-label="Следваща страница">→</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- ===== ПОКАНА ЗА КОНТАКТ ===== -->
+        <section class="sec">
+            <div class="cta reveal">
+                <span class="eyebrow">Търсиш конкретна част?</span>
+                <h3 class="sec__title">Ще я намерим за теб</h3>
+                <p class="sec__sub">Кажи ни марка, модел, година и каква част ти трябва, а ние ще я потърсим.</p>
+                <div class="cta__actions">
+                    <a href="contacts.html" class="btn">Изпрати запитване</a>
+                    <a href="cars.html" class="btn btn--ghost">Виж автомобилите</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ФУТЪР ===== -->
+        <footer class="site-footer">
+            <div class="site-footer__grid">
+                <div>
+                    <span class="site-footer__brand">Elegant Auto</span>
+                    <p class="site-footer__text">Отношението е на първо място.</p>
+                </div>
+                <div>
+                    <h5>Контакти</h5>
+                    <ul>
+                        <li>[Адрес на салона]</li>
+                        <li>[Телефон]</li>
+                        <li>[Имейл]</li>
+                        <li>[Работно време]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="site-footer__bar">
+                <span>&copy; 2026 Elegant Auto. All rights reserved.</span>
+                <span>Made by Joroman</span>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
